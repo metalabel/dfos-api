@@ -99,7 +99,7 @@ jobs:
       - name: Build
         run: pnpm build
 
-      # Trusted publishing needs npm >= 11.5.1; Node 22 ships npm 10.
+      # Trusted publishing needs npm >= 11.5.1; pin the major explicitly rather than trust the bundled npm.
       - name: Upgrade npm for OIDC trusted publishing
         run: npm install -g npm@11
 
